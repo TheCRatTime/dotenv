@@ -53,9 +53,9 @@ extern dotenv_pkg denv;
 #include <stdlib.h>
 #include <string.h>
 
-typedef struct envmem {
+struct envmem {
   struct envmem* next;
-} envmem;
+};
 
 static void* dotenv_alloc(dotenv* env, size_t size) {
   void* ret = NULL;
